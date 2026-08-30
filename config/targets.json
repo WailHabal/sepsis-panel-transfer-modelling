@@ -1,0 +1,27 @@
+{
+  "core": [
+    "SXT",
+    "CIP",
+    "GEN",
+    "CTX",
+    "CLI",
+    "CAZ",
+    "TZP"
+  ],
+  "secondary": [
+    "LVX"
+  ],
+  "exploratory": [
+    "MEM"
+  ],
+  "excluded": {
+    "AMP": "binary minority class too small",
+    "VAN": "too few non-susceptible labels",
+    "QDA": "too few non-susceptible labels",
+    "TGC": "too few non-susceptible labels",
+    "LNZ": "too few non-susceptible labels",
+    "ERY": "too few labelled rows",
+    "SAM": "too few labelled/susceptible rows",
+    "AMK": "too few labelled rows"
+  }
+}

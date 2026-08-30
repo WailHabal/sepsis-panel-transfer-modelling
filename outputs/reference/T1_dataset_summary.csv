@@ -1,0 +1,48 @@
+section,item,count,detail
+overall,all_records,404,
+overall,study_derived_patients,341,
+overall,antibacterial_scope_records,390,
+antibiotic_labels,SXT,328,S=147; I=5; R=176; NAV=62; non_susceptible_prevalence=0.5518
+antibiotic_labels,CIP,231,S=98; I=8; R=125; NAV=159; non_susceptible_prevalence=0.5758
+antibiotic_labels,GEN,228,S=103; I=2; R=123; NAV=162; non_susceptible_prevalence=0.5482
+antibiotic_labels,CTX,195,S=74; I=0; R=121; NAV=195; non_susceptible_prevalence=0.6205
+antibiotic_labels,CLI,174,S=76; I=0; R=98; NAV=216; non_susceptible_prevalence=0.5632
+antibiotic_labels,CAZ,167,S=68; I=2; R=97; NAV=223; non_susceptible_prevalence=0.5928
+antibiotic_labels,TZP,158,S=100; I=7; R=51; NAV=232; non_susceptible_prevalence=0.3671
+top_organism_code,sho,61,
+top_organism_code,eco,50,
+top_organism_code,kpn,34,
+top_organism_code,sau,30,
+top_organism_code,sle,27,
+top_organism_code,shl,21,
+top_organism_code,sep,20,
+top_organism_code,aba,18,
+top_organism_code,pmi,15,
+top_organism_code,pae,14,
+top_organism_code,ssr,8,
+top_organism_code,sat,7,
+top_organism_code,avi,6,
+top_organism_code,kkr,6,
+top_organism_code,ecl,5,
+sample_code,sa,191,
+sample_code,se,171,
+sample_code,ur,21,
+sample_code,lp,6,
+sample_code,lc,4,
+sample_code,ab,4,
+sample_code,re,3,
+sample_code,cc,2,
+sample_code,abd,1,
+sample_code,ca,1,
+department_code,bum,217,raw coded category; authoritative name unavailable
+department_code,med,64,raw coded category; authoritative name unavailable
+department_code,crg,29,raw coded category; authoritative name unavailable
+department_code,icu,27,raw coded category; authoritative name unavailable
+department_code,oth,18,raw coded category; authoritative name unavailable
+department_code,qei,14,raw coded category; authoritative name unavailable
+department_code,crp,14,raw coded category; authoritative name unavailable
+department_code,ort,10,raw coded category; authoritative name unavailable
+department_code,max,10,raw coded category; authoritative name unavailable
+department_code,inf,1,raw coded category; authoritative name unavailable
+infection_origin_code,2,213,raw coded category; authoritative name unavailable
+infection_origin_code,1,191,raw coded category; authoritative name unavailable

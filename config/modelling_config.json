@@ -1,0 +1,83 @@
+{
+  "python_version_reported": "3.11.7",
+  "endpoint": {
+    "primary": "recorded S versus recorded I+R",
+    "sensitivity": "recorded R versus recorded S; target I excluded"
+  },
+  "core_targets": [
+    "SXT",
+    "CIP",
+    "GEN",
+    "CTX",
+    "CLI",
+    "CAZ",
+    "TZP"
+  ],
+  "all_baseline_targets": [
+    "SXT",
+    "CIP",
+    "GEN",
+    "CTX",
+    "CLI",
+    "CAZ",
+    "TZP",
+    "LVX",
+    "MEM"
+  ],
+  "group_variable": "patient_id",
+  "cv": {
+    "n_splits": 5,
+    "seeds": [
+      13,
+      29,
+      55,
+      87,
+      101
+    ],
+    "use_all_folds": true
+  },
+  "masking": {
+    "train_masks_per_row": 5,
+    "test_masks_per_row": 20,
+    "same_organism_min_donors": 3,
+    "same_gram_min_donors": 5
+  },
+  "bootstrap": {
+    "unit": "patient_id",
+    "replicates": 1000,
+    "seed": 20260826
+  },
+  "models": {
+    "logistic_regression": {
+      "solver": "liblinear",
+      "max_iter": 2000
+    },
+    "catboost": {
+      "iterations": 300,
+      "depth": 4,
+      "learning_rate": 0.05,
+      "l2_leaf_reg": 5.0,
+      "loss_function": "Logloss",
+      "allow_writing_files": false,
+      "thread_count": -1
+    }
+  },
+  "B0": {
+    "minimum_organism_training_n": 5
+  },
+  "robustness": {
+    "method": "leave-one-infection_origin_code-out",
+    "held_out_codes": [
+      1,
+      2
+    ],
+    "seed": 13
+  },
+  "stratified_reporting": {
+    "organism": {
+      "min_n": 20,
+      "min_class_n": 5
+    }
+  },
+  "output_dir": "outputs/reproduced"
+}

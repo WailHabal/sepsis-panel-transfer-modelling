@@ -1,0 +1,22 @@
+{
+  "F1_context_only": {
+    "features": [
+      "age",
+      "sex_code",
+      "culture_site_code",
+      "infection_origin_code",
+      "department_code",
+      "gram_code",
+      "organism_code",
+      "sample_code",
+      "qsofa_clean"
+    ],
+    "qsofa_clean_rule": "qsofa_raw outside 0-3 is set to missing for modelling only; imputation is fit in the training fold"
+  },
+  "F2_context_plus_observed_AST": {
+    "base": "F1_context_only",
+    "add": "all non-target ast_* fields as categorical S/I/R/NAV states",
+    "target_rule": "exclude the target ast_* field; all mic_* fields are excluded",
+    "missingness_rule": "NAV is an explicit observed state and is not imputed as S, I, or R"
+  }
+}

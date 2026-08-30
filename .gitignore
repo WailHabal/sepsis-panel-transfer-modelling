@@ -1,0 +1,24 @@
+# No data are part of this repository
+data/*.csv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.pkl
+*.joblib
+
+# Never commit row-level predictions or local generated results
+outputs/reproduced/*
+!outputs/reproduced/.gitkeep
+**/*oof_predictions*
+**/*record_level*
+**/*deployment_predictions*
+**/*model_completed_estimates*
+**/*patient_bootstrap_model_metrics*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/

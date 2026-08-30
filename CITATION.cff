@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the Zenodo record and associated manuscript."
+title: "Susceptibility modelling under incomplete antimicrobial susceptibility testing panels"
+type: software
+authors:
+  - family-names: "Habal"
+    given-names: "Wail"
+# TODO BEFORE RELEASE: add every manuscript/software author with ORCID and affiliation as applicable.
+version: 1.0.0
+license: MIT
+# TODO AFTER ZENODO RELEASE: add the Zenodo concept DOI and repository URL.

@@ -1,0 +1,402 @@
+[
+  {
+    "column": "record_id",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "pseudonymous identifier; required for grouping/aggregation but never a predictor"
+  },
+  {
+    "column": "source_row",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "see governed analytic-data codebook; not all fields are used as predictors"
+  },
+  {
+    "column": "patient_id",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "pseudonymous identifier; required for grouping/aggregation but never a predictor"
+  },
+  {
+    "column": "patient_record_id",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "pseudonymous identifier; required for grouping/aggregation but never a predictor"
+  },
+  {
+    "column": "patient_linkage_basis",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "see governed analytic-data codebook; not all fields are used as predictors"
+  },
+  {
+    "column": "patient_n_records",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "see governed analytic-data codebook; not all fields are used as predictors"
+  },
+  {
+    "column": "process_group_pseudo",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "see governed analytic-data codebook; not all fields are used as predictors"
+  },
+  {
+    "column": "process_recorded",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "0 | 1"
+  },
+  {
+    "column": "admission_date",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "metadata/QC field; excluded from modelling predictors"
+  },
+  {
+    "column": "admission_year",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "metadata/QC field; excluded from modelling predictors"
+  },
+  {
+    "column": "admission_precision",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "metadata/QC field; excluded from modelling predictors"
+  },
+  {
+    "column": "admission_qc",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "metadata/QC field; excluded from modelling predictors"
+  },
+  {
+    "column": "culture_date",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "metadata/QC field; excluded from modelling predictors"
+  },
+  {
+    "column": "culture_year",
+    "pandas_dtype_in_reported_file": "float64",
+    "permitted_values_or_role": "metadata/QC field; excluded from modelling predictors"
+  },
+  {
+    "column": "culture_precision",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "metadata/QC field; excluded from modelling predictors"
+  },
+  {
+    "column": "culture_qc",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "metadata/QC field; excluded from modelling predictors"
+  },
+  {
+    "column": "exit_date",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "metadata/QC field; excluded from modelling predictors"
+  },
+  {
+    "column": "exit_year",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "metadata/QC field; excluded from modelling predictors"
+  },
+  {
+    "column": "exit_precision",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "metadata/QC field; excluded from modelling predictors"
+  },
+  {
+    "column": "exit_qc",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "metadata/QC field; excluded from modelling predictors"
+  },
+  {
+    "column": "age",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "see governed analytic-data codebook; not all fields are used as predictors"
+  },
+  {
+    "column": "sex_code",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "m | f | nd"
+  },
+  {
+    "column": "culture_site_code",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "coded category; use values as supplied in the governed analytic file"
+  },
+  {
+    "column": "infection_origin_code",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "coded integer category"
+  },
+  {
+    "column": "department_code",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "coded category; use values as supplied in the governed analytic file"
+  },
+  {
+    "column": "gram_code",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "- | + | f"
+  },
+  {
+    "column": "organism_code",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "coded category; use values as supplied in the governed analytic file"
+  },
+  {
+    "column": "sample_code",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "coded category; use values as supplied in the governed analytic file"
+  },
+  {
+    "column": "diagnosis_code",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "coded category; use values as supplied in the governed analytic file"
+  },
+  {
+    "column": "resistance_type_raw",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "see governed analytic-data codebook; not all fields are used as predictors"
+  },
+  {
+    "column": "exit_way_code",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "coded category; use values as supplied in the governed analytic file"
+  },
+  {
+    "column": "qsofa_raw",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "integer source values; modelling maps values outside 0-3 to missing"
+  },
+  {
+    "column": "ast_amk",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "S | I | R | NAV"
+  },
+  {
+    "column": "ast_amp",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "S | I | R | NAV"
+  },
+  {
+    "column": "ast_sam",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "S | I | R | NAV"
+  },
+  {
+    "column": "ast_ctx",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "S | I | R | NAV"
+  },
+  {
+    "column": "ast_caz",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "S | I | R | NAV"
+  },
+  {
+    "column": "ast_cip",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "S | I | R | NAV"
+  },
+  {
+    "column": "ast_cli",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "S | I | R | NAV"
+  },
+  {
+    "column": "ast_ery",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "S | I | R | NAV"
+  },
+  {
+    "column": "ast_gen",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "S | I | R | NAV"
+  },
+  {
+    "column": "ast_lvx",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "S | I | R | NAV"
+  },
+  {
+    "column": "ast_lnz",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "S | I | R | NAV"
+  },
+  {
+    "column": "ast_mem",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "S | I | R | NAV"
+  },
+  {
+    "column": "ast_tzp",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "S | I | R | NAV"
+  },
+  {
+    "column": "ast_qda",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "S | I | R | NAV"
+  },
+  {
+    "column": "ast_sxt",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "S | I | R | NAV"
+  },
+  {
+    "column": "ast_tgc",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "S | I | R | NAV"
+  },
+  {
+    "column": "ast_van",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "S | I | R | NAV"
+  },
+  {
+    "column": "mic_amp_raw",
+    "pandas_dtype_in_reported_file": "float64",
+    "permitted_values_or_role": "numeric/raw; excluded from deposited modelling pipeline"
+  },
+  {
+    "column": "mic_caz_raw",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "numeric/raw; excluded from deposited modelling pipeline"
+  },
+  {
+    "column": "mic_ctx_raw",
+    "pandas_dtype_in_reported_file": "float64",
+    "permitted_values_or_role": "numeric/raw; excluded from deposited modelling pipeline"
+  },
+  {
+    "column": "mic_cli_raw",
+    "pandas_dtype_in_reported_file": "float64",
+    "permitted_values_or_role": "numeric/raw; excluded from deposited modelling pipeline"
+  },
+  {
+    "column": "mic_ery_raw",
+    "pandas_dtype_in_reported_file": "float64",
+    "permitted_values_or_role": "numeric/raw; excluded from deposited modelling pipeline"
+  },
+  {
+    "column": "mic_gen_raw",
+    "pandas_dtype_in_reported_file": "float64",
+    "permitted_values_or_role": "numeric/raw; excluded from deposited modelling pipeline"
+  },
+  {
+    "column": "mic_amk_raw",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "numeric/raw; excluded from deposited modelling pipeline"
+  },
+  {
+    "column": "mic_cip_raw",
+    "pandas_dtype_in_reported_file": "float64",
+    "permitted_values_or_role": "numeric/raw; excluded from deposited modelling pipeline"
+  },
+  {
+    "column": "mic_lvx_raw",
+    "pandas_dtype_in_reported_file": "float64",
+    "permitted_values_or_role": "numeric/raw; excluded from deposited modelling pipeline"
+  },
+  {
+    "column": "mic_sxt_raw",
+    "pandas_dtype_in_reported_file": "float64",
+    "permitted_values_or_role": "numeric/raw; excluded from deposited modelling pipeline"
+  },
+  {
+    "column": "mic_tzp_raw",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "numeric/raw; excluded from deposited modelling pipeline"
+  },
+  {
+    "column": "mic_sam_raw",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "numeric/raw; excluded from deposited modelling pipeline"
+  },
+  {
+    "column": "mic_mem_raw",
+    "pandas_dtype_in_reported_file": "float64",
+    "permitted_values_or_role": "numeric/raw; excluded from deposited modelling pipeline"
+  },
+  {
+    "column": "mic_van_raw",
+    "pandas_dtype_in_reported_file": "float64",
+    "permitted_values_or_role": "numeric/raw; excluded from deposited modelling pipeline"
+  },
+  {
+    "column": "mic_qda_raw",
+    "pandas_dtype_in_reported_file": "float64",
+    "permitted_values_or_role": "numeric/raw; excluded from deposited modelling pipeline"
+  },
+  {
+    "column": "mic_lnz_raw",
+    "pandas_dtype_in_reported_file": "float64",
+    "permitted_values_or_role": "numeric/raw; excluded from deposited modelling pipeline"
+  },
+  {
+    "column": "mic_tgc_raw",
+    "pandas_dtype_in_reported_file": "float64",
+    "permitted_values_or_role": "numeric/raw; excluded from deposited modelling pipeline"
+  },
+  {
+    "column": "amx_raw_unresolved",
+    "pandas_dtype_in_reported_file": "object",
+    "permitted_values_or_role": "see governed analytic-data codebook; not all fields are used as predictors"
+  },
+  {
+    "column": "n_ast_known",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "see governed analytic-data codebook; not all fields are used as predictors"
+  },
+  {
+    "column": "n_ast_nav",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "see governed analytic-data codebook; not all fields are used as predictors"
+  },
+  {
+    "column": "has_any_ast_result",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "0 | 1"
+  },
+  {
+    "column": "qc_qsofa_out_of_range",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "0 | 1"
+  },
+  {
+    "column": "qc_admission_after_exit",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "0 | 1"
+  },
+  {
+    "column": "qc_culture_before_admission",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "0 | 1"
+  },
+  {
+    "column": "qc_culture_after_exit",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "0 | 1"
+  },
+  {
+    "column": "qc_any_date_issue",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "metadata/QC field; excluded from modelling predictors"
+  },
+  {
+    "column": "antibacterial_model_scope_flag",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "0 | 1"
+  },
+  {
+    "column": "resistance_type_model_use_allowed",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "0 | 1"
+  },
+  {
+    "column": "mic_model_use_allowed",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "numeric/raw; excluded from deposited modelling pipeline"
+  },
+  {
+    "column": "duplicate_content_group",
+    "pandas_dtype_in_reported_file": "float64",
+    "permitted_values_or_role": "see governed analytic-data codebook; not all fields are used as predictors"
+  },
+  {
+    "column": "duplicate_content_group_size",
+    "pandas_dtype_in_reported_file": "int64",
+    "permitted_values_or_role": "see governed analytic-data codebook; not all fields are used as predictors"
+  }
+]

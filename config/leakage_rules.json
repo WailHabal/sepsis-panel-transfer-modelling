@@ -1,0 +1,31 @@
+{
+  "grouping_invariant": "No patient_id may cross training and held-out test partitions.",
+  "global_blocked_predictors": [
+    "record_id",
+    "patient_id",
+    "patient_record_id",
+    "source_row",
+    "process_group_pseudo",
+    "admission_date",
+    "culture_date",
+    "exit_date",
+    "resistance_type_raw",
+    "exit_way_code",
+    "all mic_* fields",
+    "amx_raw_unresolved",
+    "duplicate_content_group",
+    "duplicate_content_group_size"
+  ],
+  "per_target_forbidden": [
+    "target ast_* field",
+    "any target-derived feature",
+    "any statistic fit using held-out labels"
+  ],
+  "train_only_fit": [
+    "numeric imputation",
+    "standardization",
+    "one-hot category vocabulary",
+    "B0 empirical rates",
+    "any optional calibration/threshold"
+  ]
+}

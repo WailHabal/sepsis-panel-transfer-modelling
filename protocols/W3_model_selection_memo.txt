@@ -1,0 +1,47 @@
+SEPSIS AMR — W3-v2 MODEL-SELECTION MEMO
+========================================
+
+CANONICAL BASIS
+Rows / patients: 404 / 341
+Core targets: SXT, CIP, GEN, CTX, CLI, CAZ, TZP
+Patient-safe split combinations checked: 175 / 175
+Patient overlap failures: 0
+Donor/test-patient overlap failures: 0
+
+W2 -> FINAL ANALYSIS A CONTINUITY
+B0/LR-F1 target-seed-model comparisons: 70
+All metric continuity checks pass: True
+
+MAIN MODEL-FAMILY COMPARISON
+Evaluation: realistic transferred-panel F2
+Comparisons: 35 (7 targets x 5 seeds)
+CatBoost AUROC wins: 4/35
+CatBoost Brier wins: 5/35
+Mean CatBoost - LR AUROC: -0.025564
+Median CatBoost - LR AUROC: -0.022136
+Mean CatBoost - LR Brier: +0.017494
+(Brier: negative favors CatBoost; positive favors LR.)
+
+MODEL-SELECTION RULE
+CatBoost would displace logistic regression as the general primary family only
+if it achieved both:
+1. positive overall mean AUROC delta, and
+2. AUROC wins in more than half of target-seed comparisons.
+
+Observed promotion criterion met: False
+
+FINAL DECISION
+Logistic regression primary; CatBoost sensitivity
+
+RATIONALE
+The candidate family does not show a sufficiently consistent overall advantage
+under the realistic panel-transfer evaluation to justify replacing the simpler,
+more transparent logistic-regression family.
+
+CatBoost remains valuable as a prespecified sensitivity model, especially for
+checking whether conclusions depend on model family.
+
+No additional model family, hyperparameter sweep or post-hoc tuning is warranted.
+
+FINAL STATUS
+PASS_W3_V2_MODEL_SELECTION_CLOSURE

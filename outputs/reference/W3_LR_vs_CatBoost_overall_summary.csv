@@ -1,0 +1,3 @@
+feature_set,comparisons,CatBoost_AUROC_win_count,CatBoost_Brier_win_count,CatBoost_minus_LR_auroc_mean,CatBoost_minus_LR_auroc_median,CatBoost_minus_LR_auprc_mean,CatBoost_minus_LR_brier_mean,CatBoost_minus_LR_log_loss_mean
+F1,35,17,16,-0.002447136482581223,-0.000112752283233708,-0.006303872238531121,0.0009716340051605456,0.007909923368671157
+realistic_panel_F2,35,4,5,-0.02556388235849393,-0.022135922330097202,-0.028162959647302154,0.017493832527579,0.06123080953323024
