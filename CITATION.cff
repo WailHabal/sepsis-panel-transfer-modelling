@@ -1,11 +1,24 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the Zenodo record and associated manuscript."
-title: "Susceptibility modelling under incomplete antimicrobial susceptibility testing panels"
+message: "Please cite the associated research record and manuscript when using this software."
+title: "Sepsis panel-transfer susceptibility modelling"
 type: software
 authors:
   - family-names: "Habal"
     given-names: "Wail"
-# TODO BEFORE RELEASE: add every manuscript/software author with ORCID and affiliation as applicable.
-version: 1.0.0
+  - family-names: "Luo"
+    given-names: "Ruoyin"
+  - family-names: "Webba da Silva"
+    given-names: "Mateus"
+repository-code: "https://github.com/WailHabal/sepsis-panel-transfer-modelling"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.22863180"
+    description: "Associated study research package"
 license: MIT
-# TODO AFTER ZENODO RELEASE: add the Zenodo concept DOI and repository URL.
+keywords:
+  - antimicrobial susceptibility testing
+  - antimicrobial resistance
+  - sepsis
+  - panel transfer
+  - susceptibility modelling
+  - laboratory surveillance

@@ -1,24 +1,39 @@
-# No data are part of this repository
-data/*.csv
-*.xlsx
-*.xls
-*.parquet
-*.feather
-*.pkl
-*.joblib
+# Governed clinical data: only the documented input schema may be tracked
+/data/**
+!/data/README.md
+!/data/schema.json
 
-# Never commit row-level predictions or local generated results
-outputs/reproduced/*
-!outputs/reproduced/.gitkeep
+# Generated outputs (aggregate reference tables are tracked separately)
+/outputs/reproduced/**
+
+# Never track patient/isolate-level predictions, model-completed estimates, or private data archives
 **/*oof_predictions*
 **/*record_level*
 **/*deployment_predictions*
 **/*model_completed_estimates*
 **/*patient_bootstrap_model_metrics*
+*.parquet
+*.feather
+*.pkl
+*.joblib
+*.npy
+*.npz
+*.sqlite
+*.db
+*.xlsx
+*.xls
+*.zip
+*.7z
+*.tar
+*.tar.gz
 
-# Python
-__pycache__/
-*.py[cod]
+# Local Python environments, secrets, notebooks and transient files
 .venv/
 venv/
+__pycache__/
+*.py[cod]
 .ipynb_checkpoints/
+.env
+.env.*
+.DS_Store
+Thumbs.db
