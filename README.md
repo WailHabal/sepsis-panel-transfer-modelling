@@ -96,8 +96,4 @@ The masked-random/original-observed-panel F2 condition is an optimistic upper bo
 
 Code: MIT (`LICENSE`). Documentation and deposited aggregate tables: intended CC BY 4.0 (`LICENSE-DOCUMENTATION`). **Institutional code-ownership/licensing confirmation remains a release prerequisite.**
 
-## Citation / release status
 
-`CITATION.cff` is prepared as a draft. Before release, complete the full author list, ORCIDs/affiliations, repository URL, and Zenodo concept DOI. Cite the **concept DOI** in the manuscript.
-
-See `RELEASE_CHECKLIST.md` for items that intentionally remain open until the project team resolves them.
