@@ -28,11 +28,12 @@ def main():
         if not fp.exists():
             failures.append(f'{name}: reference file missing'); continue
         r=pd.read_csv(rp); f=pd.read_csv(fp)
-        # Compare common columns only when public-table schema evolved slightly.
-        common=[c for c in f.columns if c in r.columns]
+        # Compare exact public table schema (including unexpected columns).
         missing=[c for c in f.columns if c not in r.columns]
-        if missing:
-            failures.append(f'{name}: missing columns {missing}'); continue
+        extra=[c for c in r.columns if c not in f.columns]
+        if missing or extra:
+            failures.append(f'{name}: missing columns {missing}, unexpected columns {extra}'); continue
+        common=list(f.columns)
         r=r[common].copy(); f=f[common].copy()
         # Stable sort by all non-numeric columns, then by remaining columns where possible.
         keys=[c for c in common if not pd.api.types.is_numeric_dtype(f[c])]

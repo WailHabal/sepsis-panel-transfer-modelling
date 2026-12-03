@@ -98,4 +98,10 @@ The count-matched panel comparison in the later manuscript and the EUMBO coverag
 
 Software citation information is provided in [`CITATION.cff`](CITATION.cff). The corresponding study record is associated with DOI `10.5281/zenodo.22863180`.
 
+<<<<<<< HEAD
 The repository contains an MIT software licence (`LICENSE`) and a separate documentation licensing notice (`LICENSE-DOCUMENTATION`). The project team should confirm the applicable ownership and distribution permissions before making the repository public.
+=======
+Code: MIT (`LICENSE`). Documentation and deposited aggregate tables: intended CC BY 4.0 (`LICENSE-DOCUMENTATION`). **Institutional code-ownership/licensing confirmation remains a release prerequisite.**
+
+
+>>>>>>> 868413b10e5c12e0094c3344d5a3e93fefe1c50f

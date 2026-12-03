@@ -26,7 +26,16 @@ def main():
     add('overall','all_records',len(df)); add('overall','study_derived_patients',df.patient_id.nunique()); add('overall','antibacterial_scope_records',int((df.antibacterial_model_scope_flag==1).sum()))
     for _,r in counts[counts.target.isin(cfg['core_targets'])].iterrows(): add('antibiotic_labels',r.target,r.known_SIR,f"S={int(r.S)}; I={int(r.I)}; R={int(r.R)}; NAV={int(r.NAV)}; non_susceptible_prevalence={float(r.non_susceptible_prevalence):.4f}")
     for field,section in [('organism_code','top_organism_code'),('sample_code','sample_code'),('department_code','department_code'),('infection_origin_code','infection_origin_code')]:
-        for val,c in df[field].value_counts(dropna=False).head(15).items(): add(section,val,c,'raw coded category; authoritative name unavailable' if field in ['department_code','infection_origin_code'] else '')
+        for val,c in df[field].value_counts(dropna=False).head(15).items():
+            # Public T1 contains no individual coded-category rows with fewer than 5 records.
+            if int(c) < 5:
+                continue
+            detail = 'Source laboratory code retained; see the manuscript/data dictionary for clinical labels' if field in ('department_code','infection_origin_code') else ''
+            if field == 'sample_code' and val == 'sa':
+                detail = 'Aerobic blood-culture bottle (hospital-confirmed code)'
+            elif field == 'sample_code' and val == 'se':
+                detail = 'Anaerobic blood-culture bottle (hospital-confirmed code)'
+            add(section,val,c,detail)
     pd.DataFrame(t1).to_csv(out/'T1_dataset_summary.csv',index=False)
 
     # T2
@@ -45,7 +54,9 @@ def main():
         f=finalm[(finalm.target==abx)&(finalm.model=='LR_F2_panel_primary')].iloc[0]; rs=rs_map.loc[abx]
         s2.append({'target':abx,'IplusR_vs_S_auroc':float(f.auroc),'IplusR_vs_S_auprc':float(f.auprc),'IplusR_vs_S_brier':float(f.brier),'R_vs_S_auroc':float(rs.auroc),'R_vs_S_auprc':float(rs.auprc),'R_vs_S_brier':float(rs.brier),'auroc_change_RvsS_minus_primary':float(rs.auroc-f.auroc)})
     pd.DataFrame(s2).to_csv(out/'S2_endpoint_sensitivity_R_vs_S.csv',index=False)
-    counts.to_csv(out/'S3_all_target_feasibility_counts.csv',index=False); org.to_csv(out/'S1_performance_by_organism.csv',index=False)
+    counts.to_csv(out/'S3_all_target_feasibility_counts.csv',index=False)
+    # The public organism-specific performance table retains only reportable strata.
+    org.loc[org['reportable_flag'] == True].to_csv(out/'S1_performance_by_organism.csv',index=False)
 
     # T3
     stab=primary['stability']; stab=stab[stab.model=='LR_F2_panel_primary'].drop(columns=['model']).copy(); orig=(origin.groupby('target').agg(origin_holdout_auroc_mean=('auroc','mean'),origin_holdout_auroc_min=('auroc','min'),origin_holdout_auroc_max=('auroc','max'),mean_delta=('auroc_delta_origin_holdout_minus_primary','mean'),worst_delta=('auroc_delta_origin_holdout_minus_primary','min')).reset_index()); real=cs[['target','optimism_gap_mean','optimism_gap_median','auprc_optimism_mean','brier_difference_mean']].rename(columns={'optimism_gap_mean':'auroc_optimism_mean','optimism_gap_median':'auroc_optimism_median'}); t3=stab.merge(orig,on='target').merge(real,on='target')

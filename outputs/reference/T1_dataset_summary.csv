@@ -24,25 +24,18 @@ top_organism_code,sat,7,
 top_organism_code,avi,6,
 top_organism_code,kkr,6,
 top_organism_code,ecl,5,
-sample_code,sa,191,
-sample_code,se,171,
+sample_code,sa,191,Aerobic blood-culture bottle (hospital-confirmed code)
+sample_code,se,171,Anaerobic blood-culture bottle (hospital-confirmed code)
 sample_code,ur,21,
 sample_code,lp,6,
-sample_code,lc,4,
-sample_code,ab,4,
-sample_code,re,3,
-sample_code,cc,2,
-sample_code,abd,1,
-sample_code,ca,1,
-department_code,bum,217,raw coded category; authoritative name unavailable
-department_code,med,64,raw coded category; authoritative name unavailable
-department_code,crg,29,raw coded category; authoritative name unavailable
-department_code,icu,27,raw coded category; authoritative name unavailable
-department_code,oth,18,raw coded category; authoritative name unavailable
-department_code,qei,14,raw coded category; authoritative name unavailable
-department_code,crp,14,raw coded category; authoritative name unavailable
-department_code,ort,10,raw coded category; authoritative name unavailable
-department_code,max,10,raw coded category; authoritative name unavailable
-department_code,inf,1,raw coded category; authoritative name unavailable
-infection_origin_code,2,213,raw coded category; authoritative name unavailable
-infection_origin_code,1,191,raw coded category; authoritative name unavailable
+department_code,bum,217,Source laboratory code retained; see the manuscript/data dictionary for clinical labels
+department_code,med,64,Source laboratory code retained; see the manuscript/data dictionary for clinical labels
+department_code,crg,29,Source laboratory code retained; see the manuscript/data dictionary for clinical labels
+department_code,icu,27,Source laboratory code retained; see the manuscript/data dictionary for clinical labels
+department_code,oth,18,Source laboratory code retained; see the manuscript/data dictionary for clinical labels
+department_code,qei,14,Source laboratory code retained; see the manuscript/data dictionary for clinical labels
+department_code,crp,14,Source laboratory code retained; see the manuscript/data dictionary for clinical labels
+department_code,ort,10,Source laboratory code retained; see the manuscript/data dictionary for clinical labels
+department_code,max,10,Source laboratory code retained; see the manuscript/data dictionary for clinical labels
+infection_origin_code,2,213,Source laboratory code retained; see the manuscript/data dictionary for clinical labels
+infection_origin_code,1,191,Source laboratory code retained; see the manuscript/data dictionary for clinical labels
