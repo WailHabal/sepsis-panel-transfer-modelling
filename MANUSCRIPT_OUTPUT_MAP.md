@@ -12,7 +12,7 @@ This repository contains the **panel-transfer susceptibility-modelling component
 | Main text: target-specific performance and grouped evaluation | `outputs/reference/T2_performance_core_abx.csv`, `outputs/reference/T3_robustness_summary.csv`, `config/modelling_config.json` | Uses the seven specified target agents and five grouped-evaluation seeds. |
 | Target endpoint sensitivity and stratified modelling | `outputs/reference/S1_performance_by_organism.csv`, `S2_endpoint_sensitivity_R_vs_S.csv`, `S3_all_target_feasibility_counts.csv` | Public organism-level outputs should contain **only reportable cells** under the configured thresholds. |
 | Newer count-matched random-agent panel comparison, as discussed in the manuscript | **Not included** in the supplied modelling repository snapshot | Do not claim this analysis is reproduced here; its separate code and outputs must be identified in the wider research archive. |
-| Coverage bounds, criterion classification, conditional result sequences and joint completion planning (Figures 1–5 and 7) | **Not included** in this modelling-only repository | These belong to the wider study materials and the EUMBO application archived separately with the study record. |
+| Coverage bounds, criterion classification, conditional result sequences and joint completion planning (Figures 1–5 and 7) | `Zenodo_release/EUMBO_v1.2.2.html` provides the standalone EUMBO application; the modelling pipeline does not reproduce these figures | The record-level coverage analysis and joint allocation belong to the wider study. The EUMBO HTML is an archived release artifact, not part of the seven-target modelling scripts. |
 
 ## Reproduction boundary
 

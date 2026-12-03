@@ -37,8 +37,11 @@ Some historical scripts and output columns refer to the first condition as `mask
 | `outputs/reproduced/` | Locally regenerated outputs; excluded from version control |
 | `data/README.md`, `data/schema.json` | Expected governed input format; no clinical records |
 | `run_modelling.sh`, `run_modelling.bat` | Command-line entry points |
+| `Zenodo_release/` | Copies of the study's Zenodo upload materials (EUMBO HTML and modelling archive); see its README |
 
 The reference tables use identifiers inherited from the modelling work package; **they are not the numbering scheme of the final manuscript's Supplementary Tables**. The manuscript-to-repository mapping describes the relationship.
+
+The `Zenodo_release/` files are retained as an archive of materials uploaded separately to the Zenodo draft. Updating GitHub does not automatically modify the Zenodo record.
 
 ## Data access and governance
 
@@ -86,22 +89,16 @@ python src/compare_to_reference.py --reproduced outputs/reproduced --reference o
 
 A static integrity check or execution on synthetic data does **not** establish exact numerical reproduction using the governed clinical dataset. That comparison must be carried out separately in the controlled environment.
 
-The aggregate organism-level reporting rules are specified in `config/modelling_config.json` (at least 20 observations and at least five examples per outcome class). Verify that the deposited `S1_performance_by_organism.csv` contains only qualifying rows before publication.
+The aggregate organism-level reporting rules are specified in `config/modelling_config.json` (at least 20 observations and at least five examples per outcome class). The deposited S1 reference table contains the reportable organism–target combinations under these criteria.
 
 ## Interpretation and limitations
 
 These models assess information recoverable from existing laboratory results under different observation patterns. They are **not validated for individual antibiotic treatment selection** and do not replace organism-specific antibiograms or clinical judgement. Apparent discrimination under the original observed panels may not generalise to the limited panels available in routine workflows.
 
-The count-matched panel comparison in the later manuscript and the EUMBO coverage-planning analyses are separate research components; their complete reproduction materials are **not contained in this modelling-only repository**.
+The count-matched panel comparison and the EUMBO coverage-planning analyses are separate research components. `Zenodo_release/` includes the standalone EUMBO application, but the modelling scripts in `src/` do not reproduce the full coverage-bound, joint-allocation or count-matched analyses reported elsewhere in the manuscript.
 
 ## Citation and licensing
 
 Software citation information is provided in [`CITATION.cff`](CITATION.cff). The corresponding study record is associated with DOI `10.5281/zenodo.22863180`.
 
-<<<<<<< HEAD
-The repository contains an MIT software licence (`LICENSE`) and a separate documentation licensing notice (`LICENSE-DOCUMENTATION`). The project team should confirm the applicable ownership and distribution permissions before making the repository public.
-=======
-Code: MIT (`LICENSE`). Documentation and deposited aggregate tables: intended CC BY 4.0 (`LICENSE-DOCUMENTATION`). **Institutional code-ownership/licensing confirmation remains a release prerequisite.**
-
-
->>>>>>> 868413b10e5c12e0094c3344d5a3e93fefe1c50f
+The modelling software is distributed under the MIT licence (`LICENSE`). `LICENSE-DOCUMENTATION` sets out the proposed CC BY 4.0 terms for documentation and aggregate tables; these terms remain subject to confirmation of the relevant rights and permissions before public release.
